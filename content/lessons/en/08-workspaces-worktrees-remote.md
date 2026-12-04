@@ -17,7 +17,7 @@ A workspace is the folder (or folders) a task may read and write. One primary fo
 
 Open one: sidebar → New workspace, or select an existing one. A workspace can hold multiple project folders.
 
-When you add folders, Qoder lists each path for confirmation. Read every path. Confirm only folders whose contents you trust.
+When you add folders, Ai Agents lists each path for confirmation. Read every path. Confirm only folders whose contents you trust.
 
 Fence rules:
 
@@ -67,7 +67,7 @@ Use it for: Forge runs, dependency upgrades, refactors, or any change you'd hate
 
 ### Part C — Another computer (remote device)
 
-Terms: the controlling device is where you sit; the remote device runs the task. Both must run the same product, and the remote device must stay online and awake with Qoder running.
+Terms: the controlling device is where you sit; the remote device runs the task. Both must run the same product, and the remote device must stay online and awake with Ai Agents running.
 
 Connect (same account)
 
@@ -101,7 +101,7 @@ View synced status, steps, and change counts. Files stay on the remote device.
 
 To get a file: download it from the workspace, or ask a local agent to retrieve one specific file from an authorized path (confirm each request; no overwriting).
 
-If it stops: is the remote device asleep/off? Is Qoder still running? Quitting Qoder stops its tasks. Reconnect and check the original task before resending — work may already have finished.
+If it stops: is the remote device asleep/off? Is Ai Agents still running? Quitting Ai Agents stops its tasks. Reconnect and check the original task before resending — work may already have finished.
 
 Revoke: edit or remove the controlling device in the authorized list; revoking disconnects it immediately. Turn off Allow control to block new same-account connections.
 
@@ -111,7 +111,7 @@ This is remote control of your desktop, not a separate cloud run.
 
 Desktop: Settings → mobile section → turn on the switch allowing the app to control this device. Optionally keep this device awake (it stops when the app exits).
 
-Phone/web: sign in with the same product and account (Qoder and Qoder CN are separate worlds).
+Phone/web: sign in with the same product and account (Ai Agents and Ai Agents CN are separate worlds).
 
 Open a synced task → check workspace/device/progress → add instructions, answer approvals, or start a task where supported.
 
@@ -125,7 +125,7 @@ QBot device access is managed separately — don't confuse the two.
 
 WSL (Windows): if the project lives in Linux, sidebar → New workspace → Connect to WSL → pick distribution → pick the Linux path → wait for initialisation. Files and commands stay in WSL; you can continue from mobile once ready. A discovered distribution is not a started one — connect before expecting a task to run.
 
-Cloud tasks: sidebar device area → Cloud Qoder. Runs in the cloud with the Skills, connectors, and attachments available to that session. Good when your machine is off or underpowered. Resource availability depends on account, cloud environment, and permissions.
+Cloud tasks: sidebar device area → Cloud Ai Agents. Runs in the cloud with the Skills, connectors, and attachments available to that session. Good when your machine is off or underpowered. Resource availability depends on account, cloud environment, and permissions.
 
 Choosing the location
 
@@ -150,4 +150,4 @@ Optional phone test: enable mobile control, open one task on your phone, then tu
 
 Homework: report (a) the workspace paths you corrected, (b) whether the worktree left the live folder clean, (c) what the authorized-devices list contained.
 
-Next, Lesson 9 — Browser, Computer Use, and App Snapshots: letting Qoder see and test your web app, and letting it look at other apps on your screen — with the right limits.
+Next, Lesson 9 — Browser, Computer Use, and App Snapshots: letting Ai Agents see and test your web app, and letting it look at other apps on your screen — with the right limits.

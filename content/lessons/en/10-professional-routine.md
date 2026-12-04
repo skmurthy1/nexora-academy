@@ -143,7 +143,7 @@ Revoke unused connectors and remote devices; rotate any key that was ever expose
 
 Settings → Worktrees: delete unused checkouts; Settings → Archived: purge deliberately.
 
-Update Qoder, then re-test one critical workflow.
+Update Ai Agents, then re-test one critical workflow.
 
 Write one incident rule from anything that went wrong (template below).
 
@@ -152,7 +152,7 @@ Write one incident rule from anything that went wrong (template below).
 | Week | Focus | Daily practice | Success test |
 | --- | --- | --- | --- |
 | 1 | Foundations | One real task using the 5-part instruction, Plan for anything non-trivial, Review tab every time | 10 tasks, zero out-of-scope file changes |
-| 2 | Reuse | Build Knowledge Base, 3 commands, set Qoder's Response style = Plain language, add Memory rules, install one Skill | A week with no retyped instructions |
+| 2 | Reuse | Build Knowledge Base, 3 commands, set Ai Agents' Response style = Plain language, add Memory rules, install one Skill | A week with no retyped instructions |
 | 3 | Connections | One read-only connector; one Agent; one Worktree task | Correct account/scope proven; risky change isolated |
 | 4 | Supervised autonomy | One report-only automation with an expiration date; one Forge or Goal task; first full weekly review | Run history verified; no unattended writes |
 

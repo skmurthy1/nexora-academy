@@ -14,7 +14,7 @@ export const curriculum: StageInfo[] = [
     lessons: [
       {
         no: "1",
-        title: { en: "Your first task in Qoder", kn: "ಕ್ಯೂಡರ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಮೊದಲ ಕೆಲಸ" },
+        title: { en: "Your first task in Ai Agents", kn: "Ai Agents ನಲ್ಲಿ ನಿಮ್ಮ ಮೊದಲ ಕೆಲಸ" },
         summary: {
           en: "Open a task, give one safe instruction, watch the plan, review the diff, and accept the result. The full loop once, end to end.",
           kn: "ಒಂದು ಟಾಸ್ಕ್ ತೆರೆಯಿರಿ, ಒಂದು ಸುರಕ್ಷಿತ ಸೂಚನೆ ನೀಡಿ, ಯೋಜನೆ ನೋಡಿ, ಬದಲಾವಣೆ ಪರಿಶೀಲಿಸಿ, ಒಪ್ಪಿಕೊಳ್ಳಿ. ಇಡೀ ಚಕ್ರ ಒಮ್ಮೆ.",
@@ -22,7 +22,7 @@ export const curriculum: StageInfo[] = [
       },
       {
         no: "2",
-        title: { en: "Control: making Qoder predictable", kn: "ನಿಯಂತ್ರಣ: ಕ್ಯೂಡರ್ ಊಹಿಸಬಹುದಾದಂತೆ ಮಾಡಿ" },
+        title: { en: "Control: making Ai Agents predictable", kn: "ನಿಯಂತ್ರಣ: Ai Agents ಊಹಿಸಬಹುದಾದಂತೆ ಮಾಡಿ" },
         summary: {
           en: "Five-part instructions, Plan mode as a safety brake, and reviewing changes like a manager before you accept them.",
           kn: "ಐದು ಭಾಗಗಳ ಸೂಚನೆ, ಸುರಕ್ಷತಾ ಬ್ರೇಕ್ ಆಗಿ ಪ್ಲಾನ್ ಮೋಡ್, ಮತ್ತು ಒಪ್ಪುವ ಮೊದಲು ವ್ಯವಸ್ಥಾಪಕರಂತೆ ಬದಲಾವಣೆ ಪರಿಶೀಲನೆ.",
@@ -55,8 +55,8 @@ export const curriculum: StageInfo[] = [
         no: "5",
         title: { en: "Connectors (MCP): real tools, your control", kn: "ಕನೆಕ್ಟರ್‌ಗಳು (MCP): ನಿಜವಾದ ಸಾಧನಗಳು, ನಿಮ್ಮ ನಿಯಂತ್ರಣ" },
         summary: {
-          en: "Connect Qoder to files, databases and web tools. Decide what to allow, what to refuse, and how to verify an outside action.",
-          kn: "ಕ್ಯೂಡರ್ ಅನ್ನು ಫೈಲ್, ಡೇಟಾಬೇಸ್, ವೆಬ್ ಸಾಧನಗಳಿಗೆ ಸಂಪರ್ಕಿಸಿ. ಏನನ್ನು ಅನುಮತಿಸಬೇಕು, ನಿರಾಕರಿಸಬೇಕು, ಪರಿಶೀಲಿಸಬೇಕು ಕಲಿಯಿರಿ.",
+          en: "Connect Ai Agents to files, databases and web tools. Decide what to allow, what to refuse, and how to verify an outside action.",
+          kn: "Ai Agents ಅನ್ನು ಫೈಲ್, ಡೇಟಾಬೇಸ್, ವೆಬ್ ಸಾಧನಗಳಿಗೆ ಸಂಪರ್ಕಿಸಿ. ಏನನ್ನು ಅನುಮತಿಸಬೇಕು, ನಿರಾಕರಿಸಬೇಕು, ಪರಿಶೀಲಿಸಬೇಕು ಕಲಿಯಿರಿ.",
         },
       },
       {
@@ -101,7 +101,7 @@ export const curriculum: StageInfo[] = [
         no: "9",
         title: { en: "Browser, Computer Use, and App Snapshots", kn: "ಬ್ರೌಸರ್, ಕಂಪ್ಯೂಟರ್ ಬಳಕೆ ಮತ್ತು ಆ್ಯಪ್ ಸ್ನ್ಯಾಪ್‌ಶಾಟ್" },
         summary: {
-          en: "Let Qoder test in an isolated browser, connect your own browser for signed-in sites, and drive your desktop only when necessary.",
+          en: "Let Ai Agents test in an isolated browser, connect your own browser for signed-in sites, and drive your desktop only when necessary.",
           kn: "ಪ್ರತ್ಯೇಕ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಪರೀಕ್ಷಿಸಲು ಬಿಡಿ, ಲಾಗಿನ್ ಇರುವ ಸೈಟ್‌ಗಳಿಗೆ ನಿಮ್ಮ ಬ್ರೌಸರ್ ಸಂಪರ್ಕಿಸಿ, ಅಗತ್ಯವಿದ್ದಾಗ ಮಾತ್ರ ಡೆಸ್ಕ್‌ಟಾಪ್ ನಡೆಸಲು ಬಿಡಿ.",
         },
       },

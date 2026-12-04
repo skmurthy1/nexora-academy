@@ -20,19 +20,19 @@ The four stages are a marketing grouping (`src/content/curriculum.ts`). The port
 
 ## Lesson-by-lesson
 
-### 1. Your first task in Qoder — `01-first-task`
+### 1. Your first task in Ai Agents — `01-first-task`
 - **Objective (front matter):** Open a task, give one safe instruction, watch the plan, review the diff, and accept the result.
 - **Core skill:** The operating loop — describe → plan → approve → review diff → verify → archive.
 - **Content:** Skill framing ("giving clear jobs, controlling permissions, checking results"), the 4-stage roadmap, first live task.
 - **Deliverable:** First real task completed; landing page skeleton started.
 
-### 2. Control: making Qoder predictable — `02-control-predictable`
+### 2. Control: making Ai Agents predictable — `02-control-predictable`
 - **Objective:** Write five-part instructions, use Plan mode, and review changes like a manager.
 - **Core skill:** Instruction structure, Plan mode as a safety brake, steering mid-run, diff review.
 - **Deliverable:** Same task redone with a five-part instruction; plan approved before any change.
 
 ### 3. Permissions done properly, plus Memory — `03-permissions-and-memory`
-- **Objective:** Set permissions deliberately and teach Qoder your preferences once through Memory.
+- **Objective:** Set permissions deliberately and teach Ai Agents your preferences once through Memory.
 - **Core skill:** Allow/ask/deny decisions, blocking destructive commands, persistent Memory.
 - **Deliverable:** A permission profile the learner can explain; preferences stored in Memory.
 

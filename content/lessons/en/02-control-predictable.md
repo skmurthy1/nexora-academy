@@ -1,5 +1,5 @@
 ---
-title: 'Control: making Qoder predictable'
+title: 'Control: making Ai Agents predictable'
 objective: >-
   Write five-part instructions, use Plan mode, and review changes like a
   manager.
@@ -7,7 +7,7 @@ order: 2
 minutes: 10
 source: lesson 2.docx
 ---
-## Control: making Qoder predictable
+## Control: making Ai Agents predictable
 
 Goal of this lesson: stop "it did something weird" and start "it did exactly what I approved."
 
@@ -15,7 +15,7 @@ Four parts: a better instruction, Plan mode, steering while it runs, and reviewi
 
 ### Part A — The 5-part instruction (2 minutes to learn)
 
-Qoder is literal. A vague request produces a broad, confident, unwanted change. Use this template every time
+Ai Agents is literal. A vague request produces a broad, confident, unwanted change. Use this template every time
 
 code.txt
 
@@ -35,7 +35,7 @@ Professional:
 
 Goal: Add a "Print invoice" button to the invoice screen that opens a print-friendly view. Scope: Only the invoice screen files and the invoice print layout. Don't touch: Login, payments, tax calculation, and the database. Constraints: Reuse existing buttons and colors. Keep the UI in English. Proof: Tell me which files changed and how to test it manually; do not deploy anything.
 
-That last line matters. It tells Qoder not to overreach, which is the most common beginner failure.
+That last line matters. It tells Ai Agents not to overreach, which is the most common beginner failure.
 
 ### Part B — Plan mode (the safety brake)
 
@@ -47,7 +47,7 @@ The composer shows Turn off plan mode while it's active. (On macOS you can also 
 
 Paste your 5-part instruction and send.
 
-Qoder replies with a plan — often as a reviewable table. It may ask questions first; answer them.
+Ai Agents replies with a plan — often as a reviewable table. It may ask questions first; answer them.
 
 Judge the plan against this checklist
 
@@ -117,4 +117,4 @@ Open Review → Last turn and confirm zero file changes.
 
 That last check is the lesson: you now verify instead of trusting.
 
-Homework: report (a) what the plan looked like, (b) whether Review showed zero changes, (c) anything you had to rephrase. Then Lesson 3: permissions done properly, plus Memory — teaching Qoder your business rules once so you stop repeating them.
+Homework: report (a) what the plan looked like, (b) whether Review showed zero changes, (c) anything you had to rephrase. Then Lesson 3: permissions done properly, plus Memory — teaching Ai Agents your business rules once so you stop repeating them.

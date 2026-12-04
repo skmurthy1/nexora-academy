@@ -5,7 +5,7 @@ import { db } from "@/lib/db";
 import { env } from "@/lib/env";
 import { saveBufferAsFile } from "@/lib/storage";
 import { writeAudit } from "@/lib/audit";
-import { pdfColors, pdfDate, pdfSafe } from "./pdf";
+import { pdfColors, pdfDate, pdfSafe, embedLogo } from "./pdf";
 
 export class CertificateNotEligibleError extends Error {
   constructor() {
@@ -89,6 +89,8 @@ export async function issueCertificateForEnrollment(
 
   center("NEXORA ACADEMY", height - 90, helvBold, 11);
   center("a Nexora Softwares training programme", height - 106, helv, 8.5, pdfColors.soft);
+  const logo = await embedLogo(pdfDoc);
+  if (logo) page.drawImage(logo, { x: width - 104, y: height - 104, width: 40, height: 40 });
   center("Certificate of Completion", height - 160, serifBold, 34);
   center("This certificate is proudly presented to", height - 195, serifItalic, 13, pdfColors.soft);
   center(enrollment.user.name, height - 240, serifBold, 28, pdfColors.ink);

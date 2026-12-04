@@ -99,7 +99,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   <span className="size-2.5 rounded-full bg-[#febc2e]" />
                   <span className="size-2.5 rounded-full bg-[#28c840]" />
                 </div>
-                <span className="text-[11px] font-medium text-ink-soft">Qoder · Lesson 1 task</span>
+                <span className="text-[11px] font-medium text-ink-soft">Ai Agents · Lesson 1 task</span>
                 <Badge tone="success" className="text-[10px]">{m.common.active}</Badge>
               </div>
               <div className="space-y-4 p-5">

@@ -3,7 +3,7 @@ import { db } from "@/lib/db";
 import { getAppSettings } from "@/lib/settings";
 import { saveBufferAsFile } from "@/lib/storage";
 import { writeAudit } from "@/lib/audit";
-import { paiseToInr, pdfColors, pdfDate, pdfSafe } from "./pdf";
+import { paiseToInr, pdfColors, pdfDate, pdfSafe, embedLogo } from "./pdf";
 
 export async function issueReceiptPdf(receiptId: string, actor?: { id: string; role: string }) {
   const receipt = await db.receipt.findUnique({
@@ -31,6 +31,8 @@ export async function issueReceiptPdf(receiptId: string, actor?: { id: string; r
   const right = width - 48;
 
   page.drawRectangle({ x: 0, y: height - 110, width, height: 110, color: pdfColors.ink });
+  const logo = await embedLogo(pdfDoc);
+  if (logo) page.drawImage(logo, { x: right - 30, y: height - 104, width: 30, height: 30 });
   page.drawText("NEXORA ACADEMY", { x: left, y: height - 52, size: 16, font: helvBold, color: pdfColors.line });
   page.drawText(pdfSafe(settings.legalName), { x: left, y: height - 70, size: 9, font: helv, color: pdfColors.faint });
   page.drawText(pdfSafe(settings.address), { x: left, y: height - 84, size: 8, font: helv, color: pdfColors.faint });

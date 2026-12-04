@@ -23,7 +23,7 @@ SEO titles per page: Home (absolute meta title), Curriculum "What you will learn
 
 **Eyebrow:** Bengaluru · AI-first software training
 **H1:** Build real software *without writing code.*
-**Subtitle:** A 10-lesson, hands-on program that teaches you to build websites, mobile apps and full-stack products with Qoder — an AI coding partner. ₹5,000 once. 12 months of support. Nothing hidden.
+**Subtitle:** A 10-lesson, hands-on program that teaches you to build websites, mobile apps and full-stack products with Ai Agents — an AI coding partner. ₹5,000 once. 12 months of support. Nothing hidden.
 **CTAs:** Join the next batch / See the curriculum
 **Trust line:** One fee. Printed invoice. No upsell at the end.
 
@@ -101,7 +101,7 @@ CTA: Read the refund policy.
 
 1. **Do I need coding experience?** No. The program is designed for zero coding background. If you can write a clear WhatsApp message, you can direct the AI and follow the lessons. Comfort with Excel or Canva helps.
 2. **Is ₹5,000 really the full fee?** Yes. One payment covers all ten lessons, portal access, lab access for offline batches, the certificate and twelve months of support. No unlock fees and no commission on your earnings.
-3. **What is Qoder?** Qoder is an AI coding agent. You describe the outcome, it writes and runs the code, and you approve each change. We teach you how to instruct it, control it and verify what it produced.
+3. **What is Ai Agents?** Ai Agents is an AI coding agent. You describe the outcome, it writes and runs the code, and you approve each change. We teach you how to instruct it, control it and verify what it produced.
 4. **Can I really build apps without coding?** You will build real websites and web apps — pages, logins, databases, dashboards and deployment. You direct the AI and check the result. You will not type code by hand, but you will learn the judgement that makes AI output reliable.
 5. **Offline or online?** Both. Offline batches run at our 150-seat lab in Bengaluru with laptops, internet and UPS backup. Online students get the same live lessons and the portal.
 6. **Is Kannada support available?** Yes. Lessons and doubt sessions are available in Kannada and English, and written material is in both languages.

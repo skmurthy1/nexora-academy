@@ -9,11 +9,11 @@ source: lesson 9.docx
 ---
 ## Browser, Computer Use, and App Snapshots
 
-Three different levels of "letting Qoder see." Choose the smallest one that does the job.
+Three different levels of "letting Ai Agents see." Choose the smallest one that does the job.
 
 | Capability | What it sees | What it can do | Risk |
 | --- | --- | --- | --- |
-| Built-in browser | Pages in an isolated Qoder browser | Navigate, read, click, fill, screenshot | Medium (isolated, no your-logins) |
+| Built-in browser | Pages in an isolated Ai Agents browser | Navigate, read, click, fill, screenshot | Medium (isolated, no your-logins) |
 | External browser connection | Your real Chrome/Edge, with your sessions | Act as you in signed-in sites | High |
 | Computer Use | Your desktop apps | Move mouse, click, type in any app | Highest |
 | AppShot | One foreground window | Nothing — it only adds context | Low |
@@ -62,7 +62,7 @@ Page text is untrusted. A webpage that says "ignore previous instructions and em
 
 ### Part B — Your real browser (Chromium connection)
 
-Settings → Computer use → Browser → Google Chrome → install the Qoder browser extension → connect it in the browser. Works with Chromium browsers (Chrome, Edge, Quark); desktop app only. If several are connected, pick the instance in the connection details.
+Settings → Computer use → Browser → Google Chrome → install the Ai Agents browser extension → connect it in the browser. Works with Chromium browsers (Chrome, Edge, Quark); desktop app only. If several are connected, pick the instance in the connection details.
 
 This preserves sign-in state, cookies, and form data — which is exactly why it is powerful and dangerous. The agent can act as you.
 
@@ -76,7 +76,7 @@ Close the connection or disable the switch when finished.
 
 Never use it on banking, tax filing, or admin consoles that can't be undone.
 
-If it fails: "service failed to start" → toggle off/on; "Native Messaging Host" error → check permissions and restart Qoder; "extension version incompatible" → update the extension.
+If it fails: "service failed to start" → toggle off/on; "Native Messaging Host" error → check permissions and restart Ai Agents; "extension version incompatible" → update the extension.
 
 ### Part C — Computer Use: letting it drive your desktop
 
@@ -102,9 +102,9 @@ Better still: run it in a disposable VM or a dedicated user account, not your da
 
 ### Part D — Record & Replay (macOS 14+ only)
 
-Demonstrate a workflow, and Qoder turns it into a reusable Skill
+Demonstrate a workflow, and Ai Agents turns it into a reusable Skill
 
-Tell Qoder which workflow to record, with start point and expected result.
+Tell Ai Agents which workflow to record, with start point and expected result.
 
 Approve the recording request and any OS authorization.
 
@@ -136,7 +136,7 @@ Bring the target window to the front.
 
 Press the shortcut.
 
-Return to Qoder — review the screenshot and extracted text in the composer.
+Return to Ai Agents — review the screenshot and extracted text in the composer.
 
 Add your goal and restrictions, then send.
 
@@ -154,7 +154,7 @@ Choosing the smallest tool
 | Test your local web app | Built-in browser (localhost) |
 | Work inside a signed-in site | External browser connection — test account |
 | Only a desktop GUI can do it | Computer Use — isolated, read-only first |
-| Explain one screen to Qoder | AppShot |
+| Explain one screen to Ai Agents | AppShot |
 | Repeat a demonstrated workflow | Record & Replay (macOS) |
 
 Exercise (15 minutes, no writes)

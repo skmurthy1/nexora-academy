@@ -13,20 +13,20 @@ const lessons = [
   {
     file: "lesson 1.docx",
     slug: "first-task",
-    title: "Your first task in Qoder",
+    title: "Your first task in Ai Agents",
     objective: "Open a task, give one safe instruction, watch the plan, review the diff, and accept the result.",
   },
   {
     file: "lesson 2.docx",
     slug: "control-predictable",
-    title: "Control: making Qoder predictable",
+    title: "Control: making Ai Agents predictable",
     objective: "Write five-part instructions, use Plan mode, and review changes like a manager.",
   },
   {
     file: "lesson 3.docx",
     slug: "permissions-and-memory",
     title: "Permissions done properly, plus Memory",
-    objective: "Set permissions deliberately and teach Qoder your preferences once through Memory.",
+    objective: "Set permissions deliberately and teach Ai Agents your preferences once through Memory.",
   },
   {
     file: "lesson 4.docx",

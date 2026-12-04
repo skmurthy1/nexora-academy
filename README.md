@@ -1,6 +1,6 @@
 # Nexora Academy
 
-A 10-lesson, hands-on program that teaches you to build real software with Qoder — websites, mobile apps and full-stack products — without writing code by hand. **₹5,000 once. 12 months of support. Nothing hidden.**
+A 10-lesson, hands-on program that teaches you to build real software with Ai Agents — websites, mobile apps and full-stack products — without writing code by hand. **₹5,000 once. 12 months of support. Nothing hidden.**
 
 This repository contains the complete platform behind the program: the bilingual marketing site, the enrollment and UPI payment verification flow, the student portal, and the staff admin console.
 

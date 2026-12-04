@@ -53,7 +53,7 @@ Never add production credentials, personal data, or anything you're not authoris
 
 ### Part B — Skills (packaged methods)
 
-A Skill is a workflow written by someone else — or by you — that Qoder follows instead of you re-explaining the process every time.
+A Skill is a workflow written by someone else — or by you — that Ai Agents follows instead of you re-explaining the process every time.
 
 Find and install
 
@@ -69,7 +69,7 @@ Use it
 
 Two ways
 
-Let it match: just describe the task; Qoder considers installed Skill descriptions. A keyword alone doesn't trigger one.
+Let it match: just describe the task; Ai Agents considers installed Skill descriptions. A keyword alone doesn't trigger one.
 
 Choose it yourself: type / in the composer, select the Skill, then add your instructions. (Selecting the Skill alone may not start the work — always add the request.)
 
@@ -79,7 +79,7 @@ Create your own (later, when you have a repeatable process)
 
 Extensions → Skills → Add Skills
 
-Create with Qoder — describe the workflow in a new task; it stays on this device.
+Create with Ai Agents — describe the workflow in a new task; it stays on this device.
 
 Upload Skill — one ZIP, .skill, or SKILL.md file at a time; folders can't be uploaded directly.
 
@@ -152,6 +152,6 @@ Create /weekly-status in your user commands folder. Run it in a new task against
 
 Break it deliberately: rename the file to weekly-status.txt and confirm it disappears from /. Rename it back.
 
-Homework: report (a) whether Qoder found your known answer in the Knowledge Base, (b) which Skill you installed and whether / listed it, (c) the exact text of your /weekly-status command.
+Homework: report (a) whether Ai Agents found your known answer in the Knowledge Base, (b) which Skill you installed and whether / listed it, (c) the exact text of your /weekly-status command.
 
-Next, Lesson 5 — Connectors (MCP): letting Qoder use your real tools (email, calendar, database, accounting) safely.
+Next, Lesson 5 — Connectors (MCP): letting Ai Agents use your real tools (email, calendar, database, accounting) safely.

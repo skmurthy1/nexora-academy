@@ -1,5 +1,5 @@
 ---
-title: Your first task in Qoder
+title: Your first task in Ai Agents
 objective: >-
   Open a task, give one safe instruction, watch the plan, review the diff, and
   accept the result.
@@ -28,7 +28,7 @@ Click New task on the Home screen.
 
 In the sidebar, choose the device (This computer / Local).
 
-Leave the workspace empty for this exercise. (A workspace is just the folder Qoder is allowed to work inside — we add it in Lesson 2.)
+Leave the workspace empty for this exercise. (A workspace is just the folder Ai Agents is allowed to work inside — we add it in Lesson 2.)
 
 In the composer, type a real job, for example
 

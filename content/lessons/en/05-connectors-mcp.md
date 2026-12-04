@@ -11,14 +11,14 @@ This is the lesson where a mistake sends a real email or changes a real invoice.
 
 What a connector actually is
 
-A connector (MCP server) is a plug that gives Qoder tools inside an external service — calendar, email, a database, accounting, project management.
+A connector (MCP server) is a plug that gives Ai Agents tools inside an external service — calendar, email, a database, accounting, project management.
 
 Two kinds
 
 | Kind | What it means | Trust level |
 | --- | --- | --- |
 | Marketplace connector | Someone packaged and published the integration | Review publisher and requested access, then test |
-| Custom MCP server | You point Qoder at a server, often a local program | You are installing software — review it like software |
+| Custom MCP server | You point Ai Agents at a server, often a local program | You are installing software — review it like software |
 
 The critical mental model — four separate locks:
 
@@ -58,7 +58,7 @@ Keep Ask every time for any task touching a real system. Never combine Full acce
 
 Review every approval prompt — service, account, action, target. If the destination domain or account is unfamiliar, deny.
 
-Revoke when finished. Disconnect in Qoder and revoke access in the provider's own settings. Uninstalling does not always revoke the token.
+Revoke when finished. Disconnect in Ai Agents and revoke access in the provider's own settings. Uninstalling does not always revoke the token.
 
 Custom MCP = code you run. Review the command, URL, arguments, and environment-variable names before adding. Unknown publisher → don't add. Placing a random server in your settings is like installing an unknown .exe.
 
@@ -68,7 +68,7 @@ Extensions → Connectors → Add Connector → Add custom MCP. Two ways: a form
 
 Transport is either a local command or a remote url — exactly one.
 
-Timeout is in milliseconds, allowed 1000–2147483647, empty = default policy. 60000 = 60 seconds. A timeout means Qoder stopped waiting — it does not prove a write was cancelled or rolled back. Verify the actual result before retrying any write.
+Timeout is in milliseconds, allowed 1000–2147483647, empty = default policy. 60000 = 60 seconds. A timeout means Ai Agents stopped waiting — it does not prove a write was cancelled or rolled back. Verify the actual result before retrying any write.
 
 Click Add MCP only after you understand every field.
 

@@ -23,7 +23,7 @@ An Agent stores: instructions, default model, permissions, selected Skills/MCP/P
 
 Set the built-in agent's voice first (2 minutes, high value)
 
-Settings → Agent → edit the built-in Qoder agent → Response style
+Settings → Agent → edit the built-in Ai Agents agent → Response style
 
 Detail level: Concise / Standard / Detailed
 
@@ -53,9 +53,9 @@ Alternative: describe it in a task ("Create a release reviewer that analyzes onl
 
 Use it
 
-New task → click the Qoder name at the top → Custom Agents → pick your agent. The executor name changes; then send.
+New task → click the Ai Agents name at the top → Custom Agents → pick your agent. The executor name changes; then send.
 
-Mid-conversation: "Give the proposal above to my compliance reviewer agent. Analyze only, do not modify files. Bring back findings and open questions." Qoder creates a delegated task; wait for the returned result before treating it as done.
+Mid-conversation: "Give the proposal above to my compliance reviewer agent. Analyze only, do not modify files. Bring back findings and open questions." Ai Agents creates a delegated task; wait for the returned result before treating it as done.
 
 Good first agents for you:
 
@@ -99,7 +99,7 @@ If any is false: run it manually first.
 
 Create one
 
-Automations from Home → New automation (or Create with Qoder, or Templates).
+Automations from Home → New automation (or Create with Ai Agents, or Templates).
 
 Name, execution (local or cloud), schedule, time, time zone. Optionally Set expiration date — do this for every automation.
 
@@ -111,7 +111,7 @@ Execution authorization (local only): this is the dangerous switch — it lets t
 
 Create.
 
-Local limits: Qoder must be running, the device awake (Keep device awake helps), and the folder reachable. Cloud can't use your local environment; it can take up to 20 attachments / 100 MiB. Cloud automations also consume credits on every run — a schedule is a recurring bill, not a one-off.
+Local limits: Ai Agents must be running, the device awake (Keep device awake helps), and the folder reachable. Cloud can't use your local environment; it can take up to 20 attachments / 100 MiB. Cloud automations also consume credits on every run — a schedule is a recurring bill, not a one-off.
 
 Verify — always
 
@@ -143,7 +143,7 @@ Task → Agent → Team → Automation. Automate only work you've completed manu
 
 Exercise (20 minutes)
 
-Set the built-in Qoder agent's Response style to Plain language.
+Set the built-in Ai Agents agent's Response style to Plain language.
 
 Create a local agent "Release Reviewer": instructions = check against a checklist, analyze only, no file edits; permissions Ask every time; no allowed tools. Run it on a small real change. Confirm it changed nothing.
 

@@ -172,6 +172,17 @@ export default async function PayPage({
               {m.payPage.openUpi}
             </a>
             <p className="mt-3 text-xs leading-5 text-ink-soft">{m.payPage.qrHint}</p>
+            <div className="mt-5 border-t border-line pt-5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-ink-soft">{m.payPage.bankQrLabel}</p>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/upi-barcode.jpg"
+                alt={`Kotak Mahindra Bank UPI barcode for ${payment.reference}`}
+                width={320}
+                height={607}
+                className="mx-auto mt-3 w-full max-w-[320px] rounded-xl border border-line"
+              />
+            </div>
           </div>
         ) : null}
 

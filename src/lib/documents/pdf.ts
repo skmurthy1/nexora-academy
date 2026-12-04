@@ -1,4 +1,6 @@
-import { rgb } from "pdf-lib";
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { rgb, type PDFDocument, type PDFImage } from "pdf-lib";
 
 export const pdfColors = {
   ink: rgb(0.06, 0.1, 0.17),
@@ -28,4 +30,12 @@ export function pdfDate(value: Date) {
     year: "numeric",
     timeZone: "Asia/Kolkata",
   });
+}
+
+export async function embedLogo(doc: PDFDocument): Promise<PDFImage | null> {
+  try {
+    return await doc.embedPng(readFileSync(path.join(process.cwd(), "public", "logo.png")));
+  } catch {
+    return null;
+  }
 }

@@ -73,8 +73,9 @@ export function emailLayout(params: { title: string; body: string; cta?: { label
   return `<!doctype html><html><body style="margin:0;padding:0;background:#f4f6fb;font-family:Segoe UI,Arial,sans-serif;color:#101828">
   <div style="max-width:600px;margin:0 auto;padding:32px 20px">
     <div style="background:#0b1220;color:#fff;border-radius:16px 16px 0 0;padding:22px 28px">
-      <div style="font-size:13px;letter-spacing:2px;color:#93a4c3">NEXORA ACADEMY</div>
-      <div style="font-size:20px;font-weight:600;margin-top:6px">${params.title}</div>
+      <img src="${env.appUrl}/logo.png" alt="Nexora Academy" width="36" height="36" style="border-radius:10px;vertical-align:middle;margin-right:12px" />
+      <span style="font-size:13px;letter-spacing:2px;color:#93a4c3;vertical-align:middle">NEXORA ACADEMY</span>
+      <div style="font-size:20px;font-weight:600;margin-top:8px">${params.title}</div>
     </div>
     <div style="background:#fff;padding:28px;border-radius:0 0 16px 16px;border:1px solid #e6eaf2;border-top:0">
       ${params.body}

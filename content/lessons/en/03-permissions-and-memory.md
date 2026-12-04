@@ -1,7 +1,7 @@
 ---
 title: 'Permissions done properly, plus Memory'
 objective: >-
-  Set permissions deliberately and teach Qoder your preferences once through
+  Set permissions deliberately and teach Ai Agents your preferences once through
   Memory.
 order: 3
 minutes: 10
@@ -46,7 +46,7 @@ Do I understand what this command does?
 
 Would I be surprised if this ran on my machine?
 
-If any answer is no → deny, then ask "Why do you need this?" Denying is always safe; Qoder will propose another route.
+If any answer is no → deny, then ask "Why do you need this?" Denying is always safe; Ai Agents will propose another route.
 
 Useful boundaries
 
@@ -56,7 +56,7 @@ Static Check / Lightweight Scan / Deep Scan (Settings → Code security) are sec
 
 Enterprise policies can disable Full access/Auto approve; a greyed-out mode is policy, not a bug.
 
-### Part B — Memory: teaching Qoder once
+### Part B — Memory: teaching Ai Agents once
 
 What Memory is for
 
@@ -120,7 +120,7 @@ Never store: customer data, credentials, "today the price is X", or anything you
 
 Housekeeping (5 minutes a month)
 
-Open Settings → Memory, check the last-updated dates, and delete anything stale ("we're using supabase" after you migrated). Stale memory is worse than no memory because Qoder trusts it.
+Open Settings → Memory, check the last-updated dates, and delete anything stale ("we're using supabase" after you migrated). Stale memory is worse than no memory because Ai Agents trusts it.
 
 Exercise (10 minutes)
 

@@ -1,6 +1,6 @@
 # Go-to-market playbook — Nexora Academy
 
-Owner: Nexora Softwares, Bengaluru · Product: AI Software Builder (Qoder), ₹5,000 one-time, 12 months support
+Owner: Nexora Softwares, Bengaluru · Product: AI Software Builder (Ai Agents), ₹5,000 one-time, 12 months support
 Status: v1, written 4 December 2026. Numbers marked *(assumption)* must be validated in the first two weeks.
 
 ---
@@ -78,7 +78,7 @@ Break-even at **14–17 paid seats** per batch. A full batch nets roughly ₹42,
 | Freelancers | r/bangalore, meetups, Discord | "Add a deployable product to your portfolio in 5 weekends" | Reddit value posts, meetup demos, referral bounty |
 
 ### Content pillars (post 3×/week)
-1. **Build-in-public** (60–90s reel): one small feature built live with Qoder, screen-recorded, captions in English and Kannada.
+1. **Build-in-public** (60–90s reel): one small feature built live with Ai Agents, screen-recorded, captions in English and Kannada.
 2. **Anti-scam explainers** (carousel/text): refund policy, how UPI verification works, what "placement assistance" really means.
 3. **Student artifacts**: a deployed link, a certificate verification URL, a before/after portfolio.
 
@@ -128,7 +128,7 @@ Home, Curriculum, Batches, Pricing, About, FAQ, Contact, Apply, Blog (6 posts), 
 
 ### Target queries
 - "AI coding course Bangalore", "AI course for non-coders", "learn AI web development Bangalore"
-- "Qoder course", "AI coding course Kannada", "website building course Bangalore price"
+- "Ai Agents course", "AI coding course Kannada", "website building course Bangalore price"
 - Long-tail for posts: "how much does a coding course cost in Bangalore", "AI course without coding"
 
 ### On-page rules

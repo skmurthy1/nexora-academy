@@ -100,7 +100,7 @@ export const en = {
     title: "Build real software",
     titleAccent: "without writing code.",
     subtitle:
-      "A 10-lesson, hands-on program that teaches you to build websites, mobile apps and full-stack products with Qoder — an AI coding partner. ₹5,000 once. 12 months of support. Nothing hidden.",
+      "A 10-lesson, hands-on program that teaches you to build websites, mobile apps and full-stack products with Ai Agents — an AI coding partner. ₹5,000 once. 12 months of support. Nothing hidden.",
     primaryCta: "Join the next batch",
     secondaryCta: "See the curriculum",
     trust: "One fee. Printed invoice. No upsell at the end.",
@@ -345,8 +345,8 @@ export const en = {
         a: "Yes. One payment covers all ten lessons, portal access, lab access for offline batches, the certificate and twelve months of support. No unlock fees and no commission on your earnings.",
       },
       {
-        q: "What is Qoder?",
-        a: "Qoder is an AI coding agent. You describe the outcome, it writes and runs the code, and you approve each change. We teach you how to instruct it, control it and verify what it produced.",
+        q: "What is Ai Agents?",
+        a: "Ai Agents is an AI coding agent. You describe the outcome, it writes and runs the code, and you approve each change. We teach you how to instruct it, control it and verify what it produced.",
       },
       {
         q: "Can I really build apps without coding?",
@@ -451,6 +451,7 @@ export const en = {
     upiLabel: "UPI ID",
     payeeLabel: "Payee",
     qrHint: "Scan with any UPI app, or open the payment link on your phone.",
+    bankQrLabel: "Or scan our bank barcode",
     openUpi: "Open UPI app",
     copyUpi: "Copy UPI ID",
     stepsTitle: "How to pay",

@@ -15,7 +15,7 @@ Three tools for long, autonomous work. Think of them as: Goal = the destination,
 
 What it is
 
-You give a measurable end state; Qoder plans, executes, checks itself, and repeats until the goal is met or it runs out of rounds. You do not describe steps.
+You give a measurable end state; Ai Agents plans, executes, checks itself, and repeats until the goal is met or it runs out of rounds. You do not describe steps.
 
 Use it when: the target is checkable but the path isn't knowable in advance — reduce load time below X, migrate a module, reach a coverage number, eliminate a class of defects. Don't use it for: vague wishes ("make the app better") or work that needs design decisions from you mid-way.
 
