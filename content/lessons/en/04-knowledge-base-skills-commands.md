@@ -107,7 +107,7 @@ A command is just a Markdown file in the right folder
 
 | Scope | Folder | Use for |
 | --- | --- | --- |
-| User | C:\\Users\\skmur\\.qoder\\commands\\ | Anything reused across projects |
+| User | ~/.qoder/commands/ | Anything reused across projects |
 | Project | <project>\\.qoder\\commands\\ | Rules specific to that project |
 
 Create weekly-status.md there

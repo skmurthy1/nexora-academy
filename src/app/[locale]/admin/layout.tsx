@@ -41,7 +41,7 @@ export default async function AdminLayout({
         <div className="container-x flex items-center justify-between gap-4 py-3">
           <div className="flex items-center gap-4">
             <Logo locale={locale} />
-            <span className="hidden rounded-full bg-ink px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white sm:inline">
+            <span className="hidden rounded-full bg-ink px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#fff] sm:inline">
               {m.admin.title}
             </span>
           </div>

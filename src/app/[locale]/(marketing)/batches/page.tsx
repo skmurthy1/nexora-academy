@@ -6,6 +6,7 @@ import Link from "next/link";
 import { CalendarDays, MapPin, Users } from "lucide-react";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { db } from "@/lib/db";
 import { formatDate, inr } from "@/lib/utils";
 import { PageHeader } from "@/components/marketing/page-header";
@@ -17,7 +18,7 @@ import { getAppSettings } from "@/lib/settings";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.nav.batches, description: m.home.facility.body };
+  return pageMeta({ locale, path: "/batches", title: m.nav.batches, description: m.home.facility.body });
 }
 
 export default async function BatchesPage({ params }: { params: Promise<{ locale: string }> }) {

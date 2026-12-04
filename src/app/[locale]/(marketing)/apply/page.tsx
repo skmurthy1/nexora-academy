@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { CheckCircle2, ShieldCheck } from "lucide-react";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { db } from "@/lib/db";
 import { getAppSettings } from "@/lib/settings";
 import { inr } from "@/lib/utils";
@@ -14,7 +15,7 @@ import { ApplyForm } from "./apply-form";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.applyPage.title, description: m.applyPage.subtitle };
+  return pageMeta({ locale, path: "/apply", title: m.applyPage.title, description: m.applyPage.subtitle });
 }
 
 export default async function ApplyPage({

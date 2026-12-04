@@ -18,7 +18,7 @@ export function AdminNav({ items }: { items: NavItem[] }) {
             href={item.href}
             className={cn(
               "whitespace-nowrap rounded-lg px-3 py-2 text-sm transition",
-              active ? "bg-ink text-white" : "text-ink-soft hover:bg-paper hover:text-ink",
+              active ? "bg-ink text-[#fff]" : "text-ink-soft hover:bg-paper hover:text-ink",
             )}
           >
             {item.label}

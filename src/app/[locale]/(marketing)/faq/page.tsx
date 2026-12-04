@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { PageHeader } from "@/components/marketing/page-header";
 import { FaqList } from "@/components/marketing/faq-list";
 import { CtaBand } from "@/components/marketing/cta-band";
@@ -9,7 +10,7 @@ import { CtaBand } from "@/components/marketing/cta-band";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.faqPage.title, description: m.faqPage.subtitle };
+  return pageMeta({ locale, path: "/faq", title: m.faqPage.title, description: m.faqPage.subtitle });
 }
 
 export default async function FaqPage({ params }: { params: Promise<{ locale: string }> }) {

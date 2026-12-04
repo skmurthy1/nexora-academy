@@ -28,7 +28,7 @@ There is **no payment gateway**: UPI collection + manual verification is the des
 ## 3. First run
 
 ```bash
-cp .env.example .env          # then edit AUTH_SECRET, OWNER_PASSWORD
+cp env.example .env          # then edit AUTH_SECRET, OWNER_PASSWORD
 npm install
 npm run db                    # starts embedded Postgres on 55432; keep this terminal open
 # in a second terminal:
@@ -148,7 +148,7 @@ Files: `Dockerfile` (stages: `deps` → `build` → `runtime`, plus `tools`), `d
 ```bash
 # copy the project to /opt/nexora (git clone if you keep a repo, otherwise rsync/scp)
 cd /opt/nexora
-cp .env.example .env
+cp env.example .env
 # edit .env: APP_URL=https://your.domain, POSTGRES_PASSWORD=<long random>, DOMAIN=your.domain,
 # SMTP_*, OWNER_EMAIL/PASSWORD, AUTH_SECRET
 mkdir -p data/uploads && sudo chown -R 1001:1001 data/uploads   # app runs as uid 1001

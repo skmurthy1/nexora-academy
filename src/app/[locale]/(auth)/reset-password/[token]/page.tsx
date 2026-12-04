@@ -6,7 +6,11 @@ import { ResetForm } from "./reset-form";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(locale).auth.resetTitle };
+  return {
+    title: getMessages(locale).auth.resetTitle,
+    alternates: { canonical: `/${locale}/reset-password` },
+    robots: { index: false },
+  };
 }
 
 export default async function ResetPasswordPage({

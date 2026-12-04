@@ -56,7 +56,7 @@ export default async function AdminLeadsPage({
         key={s ?? "ALL"}
         href={href}
         className={`rounded-full border px-3 py-1 text-xs font-medium ${
-          active ? "border-ink bg-ink text-white" : "border-line bg-white text-ink-soft hover:text-ink"
+          active ? "border-ink bg-ink text-[#fff]" : "border-line bg-white text-ink-soft hover:text-ink"
         }`}
       >
         {s ? statusLabels[s] : m.common.all} ({s ? countOf(s) : total})
@@ -131,7 +131,7 @@ export default async function AdminLeadsPage({
                       className="h-11 w-full rounded-xl border border-line bg-white px-3.5 text-sm text-ink shadow-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
                     />
                   </label>
-                  <button className="h-11 rounded-xl bg-ink px-4 text-sm font-medium text-white hover:opacity-90">
+                  <button className="h-11 rounded-xl bg-ink px-4 text-sm font-medium text-[#fff] hover:opacity-90">
                     {m.common.save}
                   </button>
                 </form>

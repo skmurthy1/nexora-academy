@@ -167,7 +167,7 @@ export default async function PayPage({
             <p className="mt-1 font-mono text-xs text-ink-soft">{settings.upiId}</p>
             <a
               href={upiUri}
-              className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-ink px-4 py-2.5 text-sm font-medium text-white transition hover:bg-brand-900"
+              className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-ink px-4 py-2.5 text-sm font-medium text-[#fff] transition hover:bg-brand-900"
             >
               {m.payPage.openUpi}
             </a>

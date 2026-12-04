@@ -25,7 +25,7 @@ export default async function MarketingLayout({
         href={settings.whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 rounded-full bg-[#1faa59] px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-black/20 transition hover:bg-[#178a48]"
+        className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 rounded-full bg-[#1faa59] px-4 py-3 text-sm font-semibold text-[#fff] shadow-lg shadow-black/20 transition hover:bg-[#178a48]"
         aria-label={m.common.whatsapp}
       >
         <MessageCircle className="size-4" />

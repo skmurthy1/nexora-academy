@@ -4,9 +4,7 @@ import mammoth from "mammoth";
 import TurndownService from "turndown";
 import matter from "gray-matter";
 
-const SOURCE_DIR =
-  process.env.LESSONS_SOURCE_DIR ??
-  "G:/My Drive/TRAINING/MURTHY AI DETAILS/BUILDING AI  ERP SOFTWARES/qoder tutorial by murthy";
+const SOURCE_DIR = path.resolve(process.env.LESSONS_SOURCE_DIR ?? "content/lessons/source");
 const OUT_DIR = path.resolve("content/lessons/en");
 
 const lessons = [

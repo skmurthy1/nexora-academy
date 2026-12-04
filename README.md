@@ -74,7 +74,7 @@ This repository contains the complete platform behind the program: the bilingual
 Requirements: Node.js 22+, npm.
 
 ```bash
-cp .env.example .env          # then edit values as needed
+cp env.example .env          # then edit values as needed
 npm install
 
 npm run db                    # start embedded PostgreSQL 18 on :55432

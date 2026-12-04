@@ -7,10 +7,16 @@ import { posts, getPost } from "@/content/blog";
 import { PageHeader } from "@/components/marketing/page-header";
 import { Badge } from "@/components/ui/card";
 import { formatDate } from "@/lib/utils";
+import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: "Blog", description: "Notes on AI-assisted software, prices, and building a practice in Bengaluru." };
+  return pageMeta({
+    locale,
+    path: "/blog",
+    title: "Blog",
+    description: "Notes on AI-assisted software, prices, and building a practice in Bengaluru.",
+  });
 }
 
 export default async function BlogIndex({ params }: { params: Promise<{ locale: string }> }) {

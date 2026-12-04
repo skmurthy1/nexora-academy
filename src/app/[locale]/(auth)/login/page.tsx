@@ -8,7 +8,7 @@ import { LoginForm } from "./login-form";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: "Log in" };
+  return { title: "Log in", alternates: { canonical: `/${locale}/login` }, robots: { index: false } };
 }
 
 export default async function LoginPage({

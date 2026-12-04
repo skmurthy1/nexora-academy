@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { MapPin, Clock, MessageCircle, Phone } from "lucide-react";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { getAppSettings } from "@/lib/settings";
 import { PageHeader } from "@/components/marketing/page-header";
 import { LeadForm } from "./lead-form";
@@ -10,7 +11,7 @@ import { LeadForm } from "./lead-form";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.contactPage.title, description: m.contactPage.subtitle };
+  return pageMeta({ locale, path: "/contact", title: m.contactPage.title, description: m.contactPage.subtitle });
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ locale: string }> }) {

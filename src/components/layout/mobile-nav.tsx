@@ -50,7 +50,7 @@ export function MobileNav({ items, loginHref, applyHref, loginLabel, applyLabel 
             <Link
               href={applyHref}
               onClick={() => setOpen(false)}
-              className="rounded-xl bg-brand-600 px-4 py-2.5 text-center text-sm font-semibold text-white"
+              className="rounded-xl bg-brand-600 px-4 py-2.5 text-center text-sm font-semibold text-[#fff]"
             >
               {applyLabel}
             </Link>

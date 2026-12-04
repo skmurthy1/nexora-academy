@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { PageHeader } from "@/components/marketing/page-header";
 import { CtaBand } from "@/components/marketing/cta-band";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.aboutPage.title, description: m.aboutPage.body1 };
+  return pageMeta({ locale, path: "/about", title: m.aboutPage.title, description: m.aboutPage.body1 });
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {

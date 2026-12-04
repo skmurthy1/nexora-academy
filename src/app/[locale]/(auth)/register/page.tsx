@@ -8,7 +8,11 @@ import { RegisterForm } from "./register-form";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(locale).auth.registerTitle, robots: { index: false } };
+  return {
+    title: getMessages(locale).auth.registerTitle,
+    alternates: { canonical: `/${locale}/register` },
+    robots: { index: false },
+  };
 }
 
 export default async function RegisterPage({ params }: { params: Promise<{ locale: string }> }) {

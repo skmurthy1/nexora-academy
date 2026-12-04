@@ -17,7 +17,7 @@ const tones: Record<Tone, string> = {
   success: "bg-success-50 text-success-600 border-success-600/20",
   warn: "bg-warn-50 text-warn-600 border-warn-600/20",
   danger: "bg-danger-50 text-danger-600 border-danger-600/20",
-  accent: "bg-accent-300/30 text-accent-600 border-accent-500/30",
+  accent: "bg-accent-300/30 text-accent-700 border-accent-500/30",
 };
 
 export function Badge({

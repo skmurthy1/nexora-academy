@@ -64,7 +64,7 @@ Custom MCP = code you run. Review the command, URL, arguments, and environment-v
 
 Custom MCP, if you ever need it
 
-Extensions → Connectors → Add Connector → Add custom MCP. Two ways: a form (name, transport, fields) or JSON (paste the full config). It is saved under mcpServers in C:\\Users\\skmur\\.qoder\\settings.json (international edition; the file is settings.json, not setting.json).
+Extensions → Connectors → Add Connector → Add custom MCP. Two ways: a form (name, transport, fields) or JSON (paste the full config). It is saved under mcpServers in ~/.qoder/settings.json (international edition; the file is settings.json, not setting.json).
 
 Transport is either a local command or a remote url — exactly one.
 

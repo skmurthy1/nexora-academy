@@ -9,7 +9,7 @@ export async function SiteFooter({ locale }: { locale: string }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-line bg-ink text-white">
+    <footer className="border-t border-line bg-ink text-[#fff]">
       <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <div className="flex items-center gap-2.5">
@@ -28,30 +28,30 @@ export async function SiteFooter({ locale }: { locale: string }) {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/40">{m.nav.curriculum}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-            <li><Link className="hover:text-white" href={`/${locale}/curriculum`}>{m.nav.curriculum}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/batches`}>{m.nav.batches}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/pricing`}>{m.nav.pricing}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/blog`}>{m.nav.blog}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/curriculum`}>{m.nav.curriculum}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/batches`}>{m.nav.batches}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/pricing`}>{m.nav.pricing}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/blog`}>{m.nav.blog}</Link></li>
           </ul>
         </div>
 
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/40">{m.nav.contact}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-            <li><Link className="hover:text-white" href={`/${locale}/contact`}>{m.nav.contact}</Link></li>
-            <li><a className="hover:text-white" href={settings.whatsappUrl} target="_blank" rel="noopener noreferrer">{m.common.whatsapp}</a></li>
-            <li><a className="hover:text-white" href={`tel:${settings.supportPhone.replace(/\s/g, "")}`}>{settings.supportPhone}</a></li>
-            <li><Link className="hover:text-white" href={`/${locale}/login`}>{m.nav.login}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/contact`}>{m.nav.contact}</Link></li>
+            <li><a className="hover:text-[#fff]" href={settings.whatsappUrl} target="_blank" rel="noopener noreferrer">{m.common.whatsapp}</a></li>
+            <li><a className="hover:text-[#fff]" href={`tel:${settings.supportPhone.replace(/\s/g, "")}`}>{settings.supportPhone}</a></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/login`}>{m.nav.login}</Link></li>
           </ul>
         </div>
 
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/40">{m.legal.privacy.title}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-            <li><Link className="hover:text-white" href={`/${locale}/legal/privacy`}>{m.legal.privacy.title}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/legal/terms`}>{m.legal.terms.title}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/legal/refund`}>{m.legal.refund.title}</Link></li>
-            <li><Link className="hover:text-white" href={`/${locale}/verify`}>{m.verifyPage.title}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/legal/privacy`}>{m.legal.privacy.title}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/legal/terms`}>{m.legal.terms.title}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/legal/refund`}>{m.legal.refund.title}</Link></li>
+            <li><Link className="hover:text-[#fff]" href={`/${locale}/verify`}>{m.verifyPage.title}</Link></li>
           </ul>
         </div>
       </div>

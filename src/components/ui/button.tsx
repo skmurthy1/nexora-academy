@@ -6,13 +6,13 @@ const base =
   "inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 disabled:pointer-events-none disabled:opacity-60";
 
 const variantClass = {
-  primary: "bg-brand-600 text-white shadow-sm shadow-brand-600/20 hover:bg-brand-700",
-  secondary: "bg-ink text-white hover:bg-ink/90",
+  primary: "bg-brand-600 text-[#fff] shadow-sm shadow-brand-600/20 hover:bg-brand-700",
+  secondary: "bg-ink text-[#fff] hover:bg-ink/90",
   outline: "border border-line bg-white text-ink hover:border-brand-300 hover:bg-brand-50",
   ghost: "text-ink hover:bg-paper",
   accent: "bg-accent-400 text-ink hover:bg-accent-500",
-  danger: "bg-danger-600 text-white hover:bg-danger-600/90",
-  success: "bg-success-600 text-white hover:bg-success-600/90",
+  danger: "bg-danger-600 text-[#fff] hover:bg-danger-600/90",
+  success: "bg-success-600 text-[#fff] hover:bg-success-600/90",
 } as const;
 
 const sizeClass = {

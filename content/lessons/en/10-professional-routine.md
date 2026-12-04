@@ -234,7 +234,7 @@ Cost per accepted task — Credits ÷ accepted results
 
 Capstone exercise (20 minutes, all reversible)
 
-Create /weekly-review: save the weekly checklist above as C:\\Users\\skmur\\.qoder\\commands\\weekly-review.md with a description: line, then confirm it appears when you type /.
+Create /weekly-review: save the weekly checklist above as ~/.qoder/commands/weekly-review.md with a description: line, then confirm it appears when you type /.
 
 Hygiene drill: rename 5 tasks with the convention; shift-click and archive 3; set Group by → Workspace and Recent activity → Last 7 days; open My Attention.
 

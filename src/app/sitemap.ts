@@ -3,6 +3,8 @@ import { env } from "@/lib/env";
 import { posts } from "@/content/blog";
 import { legalDocs } from "@/content/legal";
 
+export const dynamic = "force-dynamic";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = env.appUrl.replace(/\/$/, "");
   const routes = ["", "/curriculum", "/batches", "/pricing", "/about", "/faq", "/contact", "/blog", "/apply"];
@@ -17,19 +19,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  const blog = posts.map((p) => ({
-    url: `${base}/en/blog/${p.slug}`,
-    lastModified: new Date(p.date),
-    changeFrequency: "monthly" as const,
-    priority: 0.5,
-  }));
+  const blog = ["en", "kn"].flatMap((locale) =>
+    posts.map((p) => ({
+      url: `${base}/${locale}/blog/${p.slug}`,
+      lastModified: new Date(p.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.5,
+    })),
+  );
 
-  const legal = legalDocs.map((d) => ({
-    url: `${base}/en/legal/${d.slug}`,
-    lastModified: now,
-    changeFrequency: "yearly" as const,
-    priority: 0.3,
-  }));
+  const legal = ["en", "kn"].flatMap((locale) =>
+    legalDocs.map((d) => ({
+      url: `${base}/${locale}/legal/${d.slug}`,
+      lastModified: now,
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    })),
+  );
 
   return [...pages, ...blog, ...legal];
 }

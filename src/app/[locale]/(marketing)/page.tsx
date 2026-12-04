@@ -8,11 +8,12 @@ import { env } from "@/lib/env";
 import { ButtonLink } from "@/components/ui/button";
 import { Badge } from "@/components/ui/card";
 import { FaqList } from "@/components/marketing/faq-list";
+import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: { absolute: m.meta.title }, description: m.meta.description, alternates: { canonical: `/${locale}` } };
+  return pageMeta({ locale, path: "", title: m.meta.title, description: m.meta.description, absoluteTitle: true });
 }
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -129,7 +130,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 <div className="rounded-xl border border-line bg-ink px-4 py-3 font-mono text-[11px] leading-5 text-white/80">
                   <span className="text-success-400">+</span> export default function Invoice() {"{"}
                   <br />
-                  &nbsp;&nbsp;<span className="text-accent-300">return</span> &lt;GstTable items=&#123;items&#125; /&gt;;
+                  &nbsp;&nbsp;<span className="text-[#fcd34d]">return</span> &lt;GstTable items=&#123;items&#125; /&gt;;
                   <br />
                   {"}"}
                 </div>
@@ -140,10 +141,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       {/* Problem */}
-      <section className="border-b border-line bg-ink py-16 text-white sm:py-20">
+      <section className="border-b border-line bg-ink py-16 text-[#fff] sm:py-20">
         <div className="container-x grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-400">{m.home.problem.eyebrow}</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#fbbf24]">{m.home.problem.eyebrow}</p>
             <h2 className="mt-3 text-2xl font-semibold leading-tight tracking-tight sm:text-3xl">{m.home.problem.title}</h2>
             <p className="mt-4 text-sm leading-7 text-white/60">{m.home.problem.body}</p>
           </div>
@@ -151,12 +152,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             <ul className="grid gap-3 sm:grid-cols-2">
               {m.home.problem.bullets.map((b) => (
                 <li key={b} className="flex items-start gap-2.5 text-sm text-white/70">
-                  <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-danger-600/20 text-[11px] text-red-300">✕</span>
+                  <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-danger-600/20 text-[11px] text-[#ffa3a3]">✕</span>
                   {b}
                 </li>
               ))}
             </ul>
-            <p className="mt-6 border-t border-white/10 pt-5 text-sm font-semibold text-white">{m.home.problem.counter}</p>
+            <p className="mt-6 border-t border-white/10 pt-5 text-sm font-semibold text-[#fff]">{m.home.problem.counter}</p>
           </div>
         </div>
       </section>
@@ -198,7 +199,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <ol className="mt-10 grid gap-4 md:grid-cols-2">
             {m.home.curriculum.stages.map((stage) => (
               <li key={stage.no} className="flex gap-5 rounded-2xl border border-line bg-white p-6">
-                <span className="text-2xl font-semibold tracking-tight text-brand-200">{stage.no}</span>
+                <span className="text-2xl font-semibold tracking-tight text-brand-600">{stage.no}</span>
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="text-base font-semibold text-ink">{stage.title}</h3>
@@ -232,7 +233,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </ul>
           </div>
           <div className="grid content-start gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl bg-gradient-to-br from-brand-600 to-brand-800 p-6 text-white">
+            <div className="rounded-2xl bg-gradient-to-br from-brand-600 to-brand-800 p-6 text-[#fff]">
               <p className="text-5xl font-semibold tracking-tight">10,000</p>
               <p className="mt-1 text-sm text-white/70">sq ft · Bengaluru</p>
               <div className="mt-6 grid grid-cols-2 gap-3 border-t border-white/15 pt-5 text-sm">
@@ -324,7 +325,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      <section className="border-t border-line bg-brand-950 py-16 text-white sm:py-20">
+      <section className="border-t border-line bg-brand-950 py-16 text-[#fff] sm:py-20">
         <div className="container-x text-center">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{m.home.finalCta.title}</h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-white/60">{m.home.finalCta.body}</p>
@@ -333,7 +334,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               {m.home.finalCta.cta}
               <ArrowRight className="size-4" />
             </ButtonLink>
-            <ButtonLink href={lp("/contact")} size="lg" variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white/10">
+            <ButtonLink href={lp("/contact")} size="lg" variant="outline" className="border-white/20 bg-transparent text-[#fff] hover:bg-white/10">
               {m.home.finalCta.secondary}
             </ButtonLink>
           </div>

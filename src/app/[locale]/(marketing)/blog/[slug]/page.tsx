@@ -9,6 +9,7 @@ import { posts, getPost } from "@/content/blog";
 import { Badge } from "@/components/ui/card";
 import { formatDate } from "@/lib/utils";
 import { ButtonLink } from "@/components/ui/button";
+import { pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -22,11 +23,14 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return {
+  return pageMeta({
+    locale,
+    path: `/blog/${slug}`,
     title: post.title,
     description: post.description,
-    openGraph: { type: "article", publishedTime: post.date, title: post.title, description: post.description },
-  };
+    type: "article",
+    date: post.date,
+  });
 }
 
 export default async function PostPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
@@ -48,7 +52,7 @@ export default async function PostPage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <article className="container-x max-w-3xl py-12 sm:py-16">
+      <article aria-label={post.title} className="container-x max-w-3xl py-12 sm:py-16">
         <Link href={`/${locale}/blog`} className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-soft hover:text-ink">
           <ArrowLeft className="size-3.5" /> Blog
         </Link>

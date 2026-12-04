@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Check, ShieldCheck } from "lucide-react";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { getAppSettings } from "@/lib/settings";
 import { PageHeader } from "@/components/marketing/page-header";
 import { FaqList } from "@/components/marketing/faq-list";
@@ -13,7 +14,7 @@ import { inr } from "@/lib/utils";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.pricingPage.title, description: m.pricingPage.subtitle };
+  return pageMeta({ locale, path: "/pricing", title: m.pricingPage.title, description: m.pricingPage.subtitle });
 }
 
 export default async function PricingPage({ params }: { params: Promise<{ locale: string }> }) {

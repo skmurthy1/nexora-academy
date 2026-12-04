@@ -45,7 +45,7 @@ export async function SiteHeader({ locale }: { locale: string }) {
           </div>
           <Link
             href={`/${locale}/apply`}
-            className="hidden h-9 items-center rounded-xl bg-brand-600 px-4 text-[13.5px] font-semibold text-white shadow-sm shadow-brand-600/20 transition hover:bg-brand-700 sm:inline-flex"
+            className="hidden h-9 items-center rounded-xl bg-brand-600 px-4 text-[13.5px] font-semibold text-[#fff] shadow-sm shadow-brand-600/20 transition hover:bg-brand-700 sm:inline-flex"
           >
             {m.nav.apply}
           </Link>

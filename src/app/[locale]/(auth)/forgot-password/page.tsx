@@ -7,7 +7,11 @@ import { ForgotForm } from "./forgot-form";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: getMessages(locale).auth.forgotTitle };
+  return {
+    title: getMessages(locale).auth.forgotTitle,
+    alternates: { canonical: `/${locale}/forgot-password` },
+    robots: { index: false },
+  };
 }
 
 export default async function ForgotPasswordPage({ params }: { params: Promise<{ locale: string }> }) {

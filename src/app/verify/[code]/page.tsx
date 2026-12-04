@@ -37,7 +37,7 @@ export default async function VerifyCertificatePage({ params }: { params: Promis
           {certificate ? (
             <>
               <div
-                className={`px-6 py-5 text-white ${revoked ? "bg-danger-600" : "bg-success-600"}`}
+                className={`px-6 py-5 text-[#fff] ${revoked ? "bg-danger-600" : "bg-success-600"}`}
               >
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
                   {revoked ? "Revoked" : "Valid certificate"}
@@ -75,7 +75,7 @@ export default async function VerifyCertificatePage({ params }: { params: Promis
             </>
           ) : (
             <>
-              <div className="bg-danger-600 px-6 py-5 text-white">
+              <div className="bg-danger-600 px-6 py-5 text-[#fff]">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">Not found</p>
                 <p className="mt-1 text-lg font-semibold">No certificate matches this code</p>
               </div>

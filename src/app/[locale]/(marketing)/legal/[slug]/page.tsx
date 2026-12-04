@@ -4,6 +4,7 @@ import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
 import { legalDocs } from "@/content/legal";
 import { PageHeader } from "@/components/marketing/page-header";
+import { pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return legalDocs.map((d) => ({ slug: d.slug }));
@@ -17,7 +18,7 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const doc = legalDocs.find((d) => d.slug === slug);
   if (!doc) return {};
-  return { title: doc.title, description: doc.intro };
+  return pageMeta({ locale, path: `/legal/${slug}`, title: doc.title, description: doc.intro });
 }
 
 export default async function LegalPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
@@ -37,7 +38,7 @@ export default async function LegalPage({ params }: { params: Promise<{ locale: 
           </p>
         </div>
       ) : null}
-      <article className="container-x max-w-3xl py-10 sm:py-14">
+      <article aria-label={doc.title} className="container-x max-w-3xl py-10 sm:py-14">
         <div className="space-y-9">
           {doc.sections.map((section) => (
             <section key={section.heading}>

@@ -64,7 +64,7 @@ export default async function PortalCertificatePage({
 
       {allDone ? (
         <Card className="overflow-hidden">
-          <div className="border-b border-line bg-ink px-6 py-8 text-center text-white">
+          <div className="border-b border-line bg-ink px-6 py-8 text-center text-[#fff]">
             <p className="text-xs font-medium uppercase tracking-[0.2em] text-white/60">{m.portal.navCertificate}</p>
             <p className="mt-3 text-2xl font-semibold tracking-tight">{user.name}</p>
             <p className="mt-1 text-sm text-white/70">

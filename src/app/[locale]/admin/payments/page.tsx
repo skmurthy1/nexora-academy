@@ -108,7 +108,7 @@ export default async function AdminPaymentsPage({
                   <form action={verifyPaymentAction} className="ml-auto">
                     <input type="hidden" name="locale" value={locale} />
                     <input type="hidden" name="paymentId" value={p.id} />
-                    <button className="rounded-lg bg-success-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-success-600/90">
+                    <button className="rounded-lg bg-success-600 px-4 py-1.5 text-xs font-semibold text-[#fff] hover:bg-success-600/90">
                       {m.admin.verify}
                     </button>
                   </form>

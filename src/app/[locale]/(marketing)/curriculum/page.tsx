@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Check } from "lucide-react";
 import { getMessages } from "@/messages";
 import { isLocale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/seo";
 import { curriculum } from "@/content/curriculum";
 import { PageHeader } from "@/components/marketing/page-header";
 import { CtaBand } from "@/components/marketing/cta-band";
@@ -11,7 +12,7 @@ import { Badge } from "@/components/ui/card";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const m = getMessages(locale);
-  return { title: m.curriculumPage.title, description: m.curriculumPage.subtitle };
+  return pageMeta({ locale, path: "/curriculum", title: m.curriculumPage.title, description: m.curriculumPage.subtitle });
 }
 
 export default async function CurriculumPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -62,7 +63,7 @@ export default async function CurriculumPage({ params }: { params: Promise<{ loc
             <div key={stage.no} className="overflow-hidden rounded-2xl border border-line bg-white">
               <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-paper px-6 py-4">
                 <div className="flex items-center gap-3">
-                  <span className="text-sm font-semibold text-brand-400">{stage.no}</span>
+                  <span className="text-sm font-semibold text-brand-600">{stage.no}</span>
                   <h3 className="text-lg font-semibold text-ink">{stage.name[lang]}</h3>
                 </div>
                 <span className="text-xs font-medium text-ink-soft">{stage.project[lang]}</span>
