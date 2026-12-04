@@ -186,6 +186,25 @@ export default async function PayPage({
           </div>
         ) : null}
 
+        {status !== "VERIFIED" && status !== "REFUNDED" ? (
+          <div className="rounded-2xl border border-line bg-white p-6 shadow-sm">
+            <h2 className="text-sm font-semibold text-ink">{m.payPage.bankTitle}</h2>
+            <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+              <dt className="text-ink-soft">{m.payPage.bankAccountNameLabel}</dt>
+              <dd className="text-right font-medium text-ink">{settings.bankAccountName}</dd>
+              <dt className="text-ink-soft">{m.payPage.bankNameLabel}</dt>
+              <dd className="text-right text-ink">{settings.bankName}</dd>
+              <dt className="text-ink-soft">{m.payPage.bankBranchLabel}</dt>
+              <dd className="text-right text-ink">{settings.bankBranch}</dd>
+            </dl>
+            <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              <CopyField value={settings.bankAccountNumber} label={m.payPage.bankAccountLabel} copiedLabel={m.common.copied} />
+              <CopyField value={settings.bankIfsc} label={m.payPage.bankIfscLabel} copiedLabel={m.common.copied} />
+            </div>
+            <p className="mt-3 text-xs leading-5 text-ink-soft">{m.payPage.bankNote}</p>
+          </div>
+        ) : null}
+
         <div className="rounded-2xl border border-line bg-paper p-6">
           <h2 className="text-sm font-semibold text-ink">{m.payPage.stepsTitle}</h2>
           <ol className="mt-3 space-y-2 text-sm leading-6 text-ink-soft">

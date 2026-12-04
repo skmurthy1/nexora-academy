@@ -11,6 +11,11 @@ export type AppSettings = {
   address: string;
   gstRate: number;
   pricePaise: number;
+  bankAccountName: string;
+  bankName: string;
+  bankBranch: string;
+  bankAccountNumber: string;
+  bankIfsc: string;
 };
 
 export const defaultSettings: AppSettings = {
@@ -23,6 +28,11 @@ export const defaultSettings: AppSettings = {
   address: "Nexora Softwares, Bangalore, Karnataka 560001",
   gstRate: 18,
   pricePaise: 500000,
+  bankAccountName: "Nexora Softwares",
+  bankName: "Kotak Mahindra Bank",
+  bankBranch: "Malleshwaram, Bengaluru 560055",
+  bankAccountNumber: "8250516456",
+  bankIfsc: "KKBK0000418",
 };
 
 export const SETTINGS_KEY = "app";
