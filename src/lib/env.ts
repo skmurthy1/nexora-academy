@@ -1,0 +1,15 @@
+export const env = {
+  appUrl: process.env.APP_URL ?? "http://localhost:3000",
+  authSecret: process.env.AUTH_SECRET ?? "dev-secret",
+  uploadDir: process.env.UPLOAD_DIR ?? "./data/uploads",
+  smtpHost: process.env.SMTP_HOST ?? "",
+  smtpPort: Number(process.env.SMTP_PORT ?? 587),
+  smtpUser: process.env.SMTP_USER ?? "",
+  smtpPass: process.env.SMTP_PASS ?? "",
+  smtpFrom: process.env.SMTP_FROM ?? "Nexora Academy <no-reply@nexorasoftwares.com>",
+  ownerEmail: process.env.OWNER_EMAIL ?? "owner@nexorasoftwares.com",
+  ownerPassword: process.env.OWNER_PASSWORD ?? "Nexora@2026",
+  ownerName: process.env.OWNER_NAME ?? "Owner",
+  cronSecret: process.env.CRON_SECRET ?? "",
+  isProd: process.env.NODE_ENV === "production",
+};

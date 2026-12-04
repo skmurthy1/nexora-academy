@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-kannada: var(--font-kannada), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe6ff;
+  --color-brand-200: #bfd2ff;
+  --color-brand-300: #93b1ff;
+  --color-brand-400: #6189fb;
+  --color-brand-500: #3b63f6;
+  --color-brand-600: #2545e6;
+  --color-brand-700: #1e36c8;
+  --color-brand-800: #1e31a1;
+  --color-brand-900: #1e2f7f;
+  --color-brand-950: #131c4a;
+
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+
+  --color-ink: #0b1220;
+  --color-ink-soft: #475467;
+  --color-paper: #f7f8fc;
+  --color-line: #e6eaf2;
+
+  --color-success-50: #ecfdf3;
+  --color-success-600: #067647;
+  --color-warn-50: #fffaeb;
+  --color-warn-600: #b54708;
+  --color-danger-50: #fef3f2;
+  --color-danger-600: #b42318;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white text-ink antialiased;
+    font-family: var(--font-sans);
+  }
+  html[lang="kn"] body {
+    font-family: var(--font-kannada);
+  }
+  ::selection {
+    background: var(--color-accent-300);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-700;
+  }
+  .h1 {
+    @apply text-4xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl;
+  }
+  .h2 {
+    @apply text-2xl font-semibold leading-tight tracking-tight text-ink sm:text-3xl lg:text-4xl;
+  }
+  .h3 {
+    @apply text-lg font-semibold text-ink;
+  }
+  .prose-lesson {
+    @apply text-[15px] leading-7 text-ink-soft;
+  }
+  .prose-lesson h1 { @apply mt-8 mb-4 text-2xl font-semibold text-ink; }
+  .prose-lesson h2 { @apply mt-8 mb-3 text-xl font-semibold text-ink; }
+  .prose-lesson h3 { @apply mt-6 mb-2 text-base font-semibold text-ink; }
+  .prose-lesson p { @apply my-3; }
+  .prose-lesson ul { @apply my-3 list-disc pl-5 space-y-1.5; }
+  .prose-lesson ol { @apply my-3 list-decimal pl-5 space-y-1.5; }
+  .prose-lesson strong { @apply font-semibold text-ink; }
+  .prose-lesson a { @apply text-brand-700 underline underline-offset-2; }
+  .prose-lesson blockquote { @apply my-4 border-l-4 border-brand-200 bg-brand-50 px-4 py-2 text-ink; }
+  .prose-lesson code { @apply rounded bg-paper px-1.5 py-0.5 font-mono text-[13px] text-brand-900; }
+  .prose-lesson pre { @apply my-4 overflow-x-auto rounded-xl bg-ink p-4 text-[13px] leading-6 text-white; }
+  .prose-lesson pre code { @apply bg-transparent p-0 text-white; }
+  .prose-lesson table { @apply my-5 w-full border-collapse text-left text-sm; }
+  .prose-lesson th { @apply border-b border-line bg-paper px-3 py-2 font-semibold text-ink; }
+  .prose-lesson td { @apply border-b border-line px-3 py-2 align-top; }
+  .prose-lesson hr { @apply my-8 border-line; }
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(11, 18, 32, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 18, 32, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(900px 420px at 12% -10%, rgba(59, 99, 246, 0.22), transparent 60%),
+    radial-gradient(700px 360px at 92% 0%, rgba(245, 158, 11, 0.16), transparent 60%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

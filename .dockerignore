@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.env
+.env.*
+!.env.example
+.pgdata
+pgdata
+data
+backups
+.test
+.playwright-mcp
+test-results
+playwright-report
+*.log
+tsconfig.tsbuildinfo
+docs
