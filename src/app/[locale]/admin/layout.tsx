@@ -32,6 +32,7 @@ export default async function AdminLayout({
     ...(allowed(["OWNER"]) ? [{ href: `/${locale}/admin/staff`, label: m.admin.staff }] : []),
     ...(allowed(["OWNER"]) ? [{ href: `/${locale}/admin/settings`, label: m.admin.settings }] : []),
     ...(allowed(["OWNER"]) ? [{ href: `/${locale}/admin/audit`, label: m.admin.audit }] : []),
+    { href: `/${locale}/admin/account`, label: m.admin.account },
   ];
 
   return (
