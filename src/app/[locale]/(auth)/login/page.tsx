@@ -44,8 +44,8 @@ export default async function LoginPage({
         <Link href={`/${locale}/forgot-password`} className="font-medium text-brand-700 hover:underline">
           {m.auth.forgot}
         </Link>
-        <Link href={`/${locale}/apply`} className="text-ink-soft hover:text-ink">
-          {m.nav.apply}
+        <Link href={`/${locale}/register`} className="font-medium text-brand-700 hover:underline">
+          {m.auth.createAccount}
         </Link>
       </div>
       <p className="mt-6 border-t border-line pt-4 text-xs leading-5 text-ink-soft">{m.auth.noAccount}</p>

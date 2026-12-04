@@ -513,6 +513,16 @@ export const en = {
     resetInvalid: "This reset link is invalid or expired.",
     resetDone: "Password updated. You can log in now.",
     backToLogin: "Back to login",
+    registerTitle: "Create your account",
+    registerSubtitle: "Students and parents of students can create an account here.",
+    name: "Full name",
+    phone: "Mobile number",
+    city: "City",
+    createAccount: "Create account",
+    haveAccount: "Already have an account?",
+    registerNote:
+      "Creating an account does not reserve a seat. To join a batch, complete the application and the ₹5,000 payment.",
+    registerExists: "An account with this email already exists. Log in instead.",
   },
   verifyPage: {
     title: "Certificate verification",

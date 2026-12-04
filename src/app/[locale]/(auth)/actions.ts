@@ -7,7 +7,7 @@ import { db } from "@/lib/db";
 import { verifyPassword } from "@/lib/auth/password";
 import { hashPassword } from "@/lib/auth/password";
 import { createSession, destroySession, revokeAllSessions } from "@/lib/auth/session";
-import { loginSchema } from "@/lib/validation";
+import { loginSchema, registerSchema, firstError } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";
 import { sendEmail, emailLayout } from "@/lib/email";
 import { env } from "@/lib/env";
@@ -62,6 +62,60 @@ export async function logoutAction(formData: FormData) {
   const locale = (formData.get("locale") as string) || "en";
   await destroySession();
   redirect(`/${locale}`);
+}
+
+export async function registerAction(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const locale = (formData.get("locale") as string) || "en";
+  const parsed = registerSchema.safeParse({
+    name: formData.get("name"),
+    email: formData.get("email"),
+    phone: formData.get("phone"),
+    city: formData.get("city") || "",
+    password: formData.get("password"),
+    confirm: formData.get("confirm"),
+  });
+  if (!parsed.success) {
+    return { error: firstError(parsed.error) };
+  }
+
+  const { ip, userAgent } = await clientMeta();
+  if (!rateLimit(`register:${ip}`, 10, 60 * 60 * 1000).ok) {
+    return { error: "Too many attempts. Try again in a few minutes." };
+  }
+
+  const existing = await db.user.findUnique({ where: { email: parsed.data.email } });
+  if (existing) {
+    return { error: "An account with this email already exists. Log in instead." };
+  }
+
+  const user = await db.user.create({
+    data: {
+      email: parsed.data.email,
+      name: parsed.data.name,
+      phone: parsed.data.phone,
+      city: parsed.data.city || null,
+      role: "STUDENT",
+      locale,
+      passwordHash: await hashPassword(parsed.data.password),
+      emailVerifiedAt: new Date(),
+      lastLoginAt: new Date(),
+    },
+  });
+  await createSession(user.id, ip ?? undefined, userAgent ?? undefined);
+
+  await sendEmail({
+    to: user.email,
+    template: "welcome-signup",
+    dedupeKey: `signup:${user.id}`,
+    subject: "Welcome to Nexora Academy — next step",
+    html: emailLayout({
+      title: "Welcome to Nexora Academy",
+      body: `<p>Hi ${user.name.split(" ")[0]},</p><p>Your account is ready. To join a batch, complete the application and the ₹5,000 payment. A counsellor verifies payments within one working day.</p>`,
+      cta: { label: "Complete your application", url: `${env.appUrl}/${locale}/apply` },
+    }),
+  });
+
+  redirect(`/${locale}/apply`);
 }
 
 export async function requestPasswordReset(_prev: ActionState, formData: FormData): Promise<ActionState> {
