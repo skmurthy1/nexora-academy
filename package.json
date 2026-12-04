@@ -12,6 +12,7 @@
     "seed": "tsx prisma/seed.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
+    "scan:secrets": "node scripts/scan-secrets.mjs",
     "lessons:import": "node scripts/docx-to-md.mjs"
   },
   "keywords": [],
