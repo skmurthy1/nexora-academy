@@ -683,6 +683,7 @@ export const kn: Messages = {
     student: "ವಿದ್ಯಾರ್ಥಿ",
     inactive: "ನಿಷ್ಕ್ರಿಯ",
     issueReceipt: "ರಸೀದಿ ರಚಿಸಿ",
+    resendWelcome: "ಸ್ವಾಗತ ಇಮೇಲ್ ಮತ್ತೆ ಕಳುಹಿಸಿ",
     emailLog: "ಇಮೇಲ್‌ಗಳು",
     sent: "ಕಳುಹಿಸಲಾಗಿದೆ",
     failed: "ವಿಫಲ",

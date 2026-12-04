@@ -272,6 +272,58 @@ export async function verifyPayment(input: {
   }
 }
 
+export async function resendWelcome(input: {
+  paymentId: string;
+  actorId: string;
+  actorRole: string;
+}): Promise<ServiceResult> {
+  const payment = await db.payment.findUnique({
+    where: { id: input.paymentId },
+    include: { application: { include: { program: true } } },
+  });
+  if (!payment) return { ok: false, error: "PAYMENT_NOT_FOUND" };
+  if (payment.status !== "VERIFIED") return { ok: false, error: "INVALID_STATE" };
+
+  const user = await db.user.findUnique({ where: { email: payment.application.email } });
+  if (!user) return { ok: false, error: "USER_NOT_FOUND" };
+
+  const token = randomBytes(32).toString("base64url");
+  await db.passwordResetToken.create({
+    data: {
+      tokenHash: createHash("sha256").update(token).digest("hex"),
+      userId: user.id,
+      expiresAt: addMonths(new Date(), 1),
+    },
+  });
+  const url = `${env.appUrl}/en/reset-password/${token}`;
+
+  await sendEmail({
+    to: user.email,
+    template: "welcome-student",
+    subject: "You're enrolled — set your password",
+    html: emailLayout({
+      title: `Welcome, ${payment.application.fullName.split(" ")[0]}!`,
+      body: `<p>Your payment is verified and your seat is confirmed.</p>
+        <p><strong>What happens next</strong></p>
+        <ul>
+          <li>Set your password using the button below. The link is valid for 1 month.</li>
+          <li>Log in to your student portal and start Lesson 1 today.</li>
+          <li>Support is included for 12 months from activation.</li>
+        </ul>`,
+      cta: { label: "Set my password", url },
+    }),
+  });
+  await writeAudit({
+    actorId: input.actorId,
+    actorRole: input.actorRole,
+    action: "payment.welcome_resent",
+    entityType: "Payment",
+    entityId: payment.id,
+    after: { to: user.email },
+  });
+  return { ok: true };
+}
+
 export async function rejectPayment(input: {
   paymentId: string;
   reason: string;

@@ -6,7 +6,7 @@ import { isLocale } from "@/lib/i18n";
 import { getMessages } from "@/messages";
 import { formatDate, formatDateTime, inr } from "@/lib/utils";
 import { Badge, Alert } from "@/components/ui/card";
-import { verifyPaymentAction, rejectPaymentAction, refundPaymentAction } from "./actions";
+import { verifyPaymentAction, rejectPaymentAction, refundPaymentAction, resendWelcomeAction } from "./actions";
 import { issueReceiptAction } from "../finance/actions";
 
 export const dynamic = "force-dynamic";
@@ -17,6 +17,7 @@ const notes: Record<string, { tone: "success" | "danger" | "warn"; text: string 
   waitlisted: { tone: "warn", text: "Payment verified. The batch was full, so the student was placed on the waitlist." },
   rejected: { tone: "warn", text: "Payment rejected. The applicant can resubmit corrected details." },
   refunded: { tone: "warn", text: "Payment refunded. Portal access revoked and seat freed." },
+  "welcome-resent": { tone: "success", text: "Welcome email with a fresh password link was sent to the student." },
   reason: { tone: "danger", text: "Add a short reason (at least 3 characters)." },
   error: { tone: "danger", text: "That action could not be completed. Check the status and try again." },
 };
@@ -212,6 +213,13 @@ export default async function AdminPaymentsPage({
                     </form>
                   )
                 ) : null}
+                <form action={resendWelcomeAction}>
+                  <input type="hidden" name="uiLocale" value={locale} />
+                  <input type="hidden" name="paymentId" value={p.id} />
+                  <button className="text-xs font-medium text-brand-700 underline underline-offset-2">
+                    {m.admin.resendWelcome}
+                  </button>
+                </form>
                 {canRefund ? (
                   <details>
                     <summary className="cursor-pointer text-xs text-ink-soft hover:text-ink">{m.admin.refund}…</summary>

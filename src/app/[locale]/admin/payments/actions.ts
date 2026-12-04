@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
-import { verifyPayment, rejectPayment, refundPayment } from "@/lib/payments/activation";
+import { verifyPayment, rejectPayment, refundPayment, resendWelcome } from "@/lib/payments/activation";
 
 const ALLOWED = ["OWNER", "COUNSELLOR", "FINANCE"] as const;
 
@@ -37,6 +37,14 @@ export async function rejectPaymentAction(formData: FormData) {
   if (reason.length < 3) back(locale, "reason");
   const result = await rejectPayment({ paymentId, reason, actorId: actor.id, actorRole: actor.role });
   back(locale, result.ok ? "rejected" : "error");
+}
+
+export async function resendWelcomeAction(formData: FormData) {
+  const locale = (formData.get("uiLocale") as string) || "en";
+  const actor = await requireFinanceActor(locale);
+  const paymentId = String(formData.get("paymentId") ?? "");
+  const result = await resendWelcome({ paymentId, actorId: actor.id, actorRole: actor.role });
+  back(locale, result.ok ? "welcome-resent" : "error");
 }
 
 export async function refundPaymentAction(formData: FormData) {

@@ -681,6 +681,7 @@ export const en = {
     student: "Student",
     inactive: "Inactive",
     issueReceipt: "Generate receipt",
+    resendWelcome: "Resend welcome email",
     emailLog: "Emails",
     sent: "Sent",
     failed: "Failed",
