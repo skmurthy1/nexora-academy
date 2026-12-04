@@ -29,4 +29,5 @@ CMD ["node", "server.js"]
 # One-shot utilities: `docker compose run --rm migrate` and `... seed`
 FROM build AS tools
 ENV NODE_ENV=production
-CMD ["npx", "prisma", "db", "push", "--skip-generate"]
+# db push cannot express raw SQL, so the receipt numbering sequence is created separately.
+CMD ["sh", "-c", "npx prisma db push --skip-generate && echo 'CREATE SEQUENCE IF NOT EXISTS receipt_seq START WITH 1 INCREMENT BY 1;' | npx prisma db execute --stdin --schema prisma/schema.prisma"]

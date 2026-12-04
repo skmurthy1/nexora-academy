@@ -101,7 +101,16 @@ export const settingsSchema = z.object({
   legalName: z.string().trim().min(2).max(160),
   address: z.string().trim().min(5).max(300),
   gstRate: z.coerce.number().min(0).max(28),
-  pricePaise: z.coerce.number().int().min(0),
+  price: z.coerce.number().min(0).max(1_000_000),
+  bankAccountName: z.string().trim().min(2).max(120),
+  bankName: z.string().trim().min(2).max(120),
+  bankBranch: z.string().trim().max(200),
+  bankAccountNumber: z.string().trim().min(6).max(30),
+  bankIfsc: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .regex(/^[A-Z]{4}0[A-Z0-9]{6}$/, "Enter a valid IFSC code"),
 });
 
 export function firstError(error: z.ZodError) {
