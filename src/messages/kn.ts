@@ -536,6 +536,9 @@ export const kn: Messages = {
     issued: "ನೀಡಿದ ದಿನಾಂಕ",
     serial: "ಪ್ರಮಾಣಪತ್ರ ಐಡಿ",
     note: "ನೆಕ್ಸೋರಾ ಅಕಾಡೆಮಿ, ಬೆಂಗಳೂರು ನೀಡಿದ್ದು. ಪರಿಶೀಲನೆ ಲೈವ್, ಹೊಂದಿರುವವರು ಬದಲಿಸಲಾಗದು.",
+    enterCode: "ಪ್ರಮಾಣಪತ್ರ ಐಡಿ",
+    codePlaceholder: "ಉದಾ. NXS-CERT-7F3K9M",
+    check: "ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲಿಸಿ",
   },
   portal: {
     navDashboard: "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",

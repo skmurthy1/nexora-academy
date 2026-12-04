@@ -534,6 +534,9 @@ export const en = {
     issued: "Issued",
     serial: "Certificate ID",
     note: "Issued by Nexora Academy, Bengaluru. Verification is live and cannot be edited by the holder.",
+    enterCode: "Certificate ID",
+    codePlaceholder: "e.g. NXS-CERT-7F3K9M",
+    check: "Verify certificate",
   },
   portal: {
     navDashboard: "Dashboard",

@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = env.appUrl.replace(/\/$/, "");
-  const routes = ["", "/curriculum", "/batches", "/pricing", "/about", "/faq", "/contact", "/blog", "/apply"];
+  const routes = ["", "/curriculum", "/batches", "/pricing", "/about", "/faq", "/contact", "/blog", "/apply", "/verify"];
   const now = new Date();
 
   const pages = ["en", "kn"].flatMap((locale) =>
